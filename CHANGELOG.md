@@ -1,3 +1,8 @@
+0.13.1.1
+---
+
+- Compatibility with GHC 9.10 (relaxed base, containers, template-haskell, QuickCheck upper bounds)
+
 0.13.1
 ---
 
